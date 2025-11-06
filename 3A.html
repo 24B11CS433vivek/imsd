@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>3A - Voter prompt</title></head><body>
+<h3>3A: Voter prompt and table</h3>
+<script>
+let name = prompt("Enter your name:");
+let age = prompt("Enter your age:");
+let status = (age >= 18) ? "Eligible to Vote" : "Not Eligible to Vote";
+document.write("<table border='1' cellpadding='6'><tr><th>Name</th><th>Age</th><th>Status</th></tr>");
+document.write("<tr><td>" + (name||'') + "</td><td>" + (age||'') + "</td><td>" + status + "</td></tr>");
+document.write("</table>");
+</script>
+</body></html>

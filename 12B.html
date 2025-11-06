@@ -1,0 +1,20 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>12B - Validate Mobile & Email</title></head><body>
+<h3>12B: Validate Mobile (10 digits) and Email</h3>
+<form onsubmit="return validateForm()">
+ Mobile: <input type="text" id="mobile"><br><br>
+ Email: <input type="text" id="email"><br><br>
+ <input type="submit" value="Submit">
+</form>
+<script>
+function validateForm(){
+ let m=document.getElementById("mobile").value.trim();
+ let e=document.getElementById("email").value.trim();
+ let m_ok=/^\d{10}$/.test(m);
+ let e_ok=/^[\w.-]+@[\w.-]+\.\w+$/.test(e);
+ if(!m_ok){alert("Invalid Mobile");return false;}
+ if(!e_ok){alert("Invalid Email");return false;}
+ alert("Valid Details!");
+ return false; // prevent navigation for demo
+}
+</script>
+</body></html>

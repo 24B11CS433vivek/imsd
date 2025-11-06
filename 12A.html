@@ -1,0 +1,20 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>12A - Factorial/Fibonacci (duplicate)</title></head><body>
+<!-- 12A maps to question 23: factorial/fibonacci (we already covered in 11B) -->
+<h3>12A: Factorial and Fibonacci (alternate)</h3>
+<input type="number" id="n" min="0" placeholder="Enter n">
+<button onclick="doFact()">Factorial</button>
+<button onclick="doFib()">Fibonacci</button>
+<pre id="out"></pre>
+<script>
+function doFact(){
+ let n=Number(document.getElementById("n").value)||0, f=1;
+ for(let i=1;i<=n;i++) f*=i;
+ document.getElementById("out").innerText='Factorial: '+f;
+}
+function doFib(){
+ let n=Number(document.getElementById("n").value)||0, a=0,b=1,arr=[];
+ for(let i=0;i<n;i++){arr.push(a);[a,b]=[b,a+b];}
+ document.getElementById("out").innerText='Fibonacci: '+arr.join(' ');
+}
+</script>
+</body></html>
